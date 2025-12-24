@@ -1,0 +1,1 @@
+export const HQ_PHONE = "18002670617";
